@@ -160,7 +160,7 @@
     "impact": "Low",
     "date": "12-07-2026",
     "time": "8:00pm",
-    "forecast": "14.2B",
+    "forecast": "12.6B",
     "previous": "27.8B",
     "actual": null
   },
@@ -193,7 +193,7 @@
     "impact": "Low",
     "date": "12-07-2026",
     "time": "11:30pm",
-    "forecast": "-2.3%",
+    "forecast": "-2.1%",
     "previous": "-6.8%",
     "actual": null
   },
@@ -215,7 +215,7 @@
     "impact": "Low",
     "date": "12-07-2026",
     "time": "11:50pm",
-    "forecast": "2.31T",
+    "forecast": "2.32T",
     "previous": "1.82T",
     "actual": null
   },
@@ -269,8 +269,8 @@
     "currency": null,
     "impact": "Low",
     "date": "12-08-2026",
-    "time": "3:03am",
-    "forecast": "745B",
+    "time": "2:30am",
+    "forecast": "810B",
     "previous": "713B",
     "actual": null
   },
@@ -280,8 +280,8 @@
     "currency": null,
     "impact": "Low",
     "date": "12-08-2026",
-    "time": "3:04am",
-    "forecast": "118.5B",
+    "time": "2:30am",
+    "forecast": "120.4B",
     "previous": "105.3B",
     "actual": null
   },
@@ -336,7 +336,7 @@
     "impact": "Low",
     "date": "12-08-2026",
     "time": "5:00am",
-    "forecast": "45.8",
+    "forecast": "45.7",
     "previous": "46.1",
     "actual": null
   },
@@ -369,7 +369,7 @@
     "impact": "Low",
     "date": "12-08-2026",
     "time": "7:45am",
-    "forecast": "-6.9B",
+    "forecast": "-6.4B",
     "previous": "-7.3B",
     "actual": null
   },
@@ -379,7 +379,7 @@
     "currency": null,
     "impact": "Low",
     "date": "12-08-2026",
-    "time": "10:33am",
+    "time": "10:02am",
     "forecast": "",
     "previous": "5.27|3.4",
     "actual": null
@@ -391,8 +391,19 @@
     "impact": "Low",
     "date": "12-08-2026",
     "time": "11:00am",
-    "forecast": "98.3",
+    "forecast": "98.0",
     "previous": "97.8",
+    "actual": null
+  },
+  {
+    "title": "ADP Weekly Employment Change",
+    "country": "USD",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-08-2026",
+    "time": "1:14pm",
+    "forecast": "",
+    "previous": "21.0K",
     "actual": null
   },
   {
@@ -403,18 +414,7 @@
     "date": "12-08-2026",
     "time": "1:15pm",
     "forecast": "",
-    "previous": "",
-    "actual": null
-  },
-  {
-    "title": "ADP Weekly Employment Change",
-    "country": "USD",
-    "currency": null,
-    "impact": "Low",
-    "date": "12-08-2026",
-    "time": "1:16pm",
-    "forecast": "",
-    "previous": "21.0K",
+    "previous": "16.5K",
     "actual": null
   },
   {
@@ -435,7 +435,7 @@
     "impact": "Low",
     "date": "12-08-2026",
     "time": "1:30pm",
-    "forecast": "4.3%",
+    "forecast": "4.5%",
     "previous": "3.6%",
     "actual": null
   },
@@ -457,8 +457,19 @@
     "impact": "Low",
     "date": "12-08-2026",
     "time": "1:30pm",
-    "forecast": "-119.4B",
+    "forecast": "-119.3B",
     "previous": "-105.0B",
+    "actual": null
+  },
+  {
+    "title": "Treasury Sec Bessent Speaks",
+    "country": "USD",
+    "currency": null,
+    "impact": "Medium",
+    "date": "12-08-2026",
+    "time": "2:30pm",
+    "forecast": "",
+    "previous": "",
     "actual": null
   },
   {
@@ -594,6 +605,17 @@
     "actual": null
   },
   {
+    "title": "MPC Member Breeden Speaks",
+    "country": "GBP",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-09-2026",
+    "time": "10:00am",
+    "forecast": "",
+    "previous": "",
+    "actual": null
+  },
+  {
     "title": "BOC Rate Statement",
     "country": "CAD",
     "currency": null,
@@ -622,7 +644,7 @@
     "impact": "Low",
     "date": "12-09-2026",
     "time": "3:00pm",
-    "forecast": "3.67B",
+    "forecast": "3.65B",
     "previous": "3.75M",
     "actual": null
   },
@@ -633,7 +655,7 @@
     "impact": "Low",
     "date": "12-09-2026",
     "time": "3:00pm",
-    "forecast": "0.9%",
+    "forecast": "0.8%",
     "previous": "0.9%",
     "actual": null
   },
@@ -743,7 +765,7 @@
     "impact": "Low",
     "date": "12-09-2026",
     "time": "11:50pm",
-    "forecast": "7.2%",
+    "forecast": "7.1%",
     "previous": "7.1%",
     "actual": null
   },
@@ -754,7 +776,7 @@
     "impact": "Low",
     "date": "12-10-2026",
     "time": "12:01am",
-    "forecast": "-38%",
+    "forecast": "-37%",
     "previous": "-36%",
     "actual": null
   },
@@ -886,7 +908,7 @@
     "impact": "Low",
     "date": "12-10-2026",
     "time": "1:30pm",
-    "forecast": "193K",
+    "forecast": "192K",
     "previous": "181K",
     "actual": null
   },
@@ -919,7 +941,7 @@
     "impact": "Low",
     "date": "12-10-2026",
     "time": "7:00pm",
-    "forecast": "",
+    "forecast": "-264.7B",
     "previous": "-404.1B",
     "actual": null
   },
@@ -932,6 +954,17 @@
     "time": "9:30pm",
     "forecast": "",
     "previous": "54.9",
+    "actual": null
+  },
+  {
+    "title": "Mid-Year Economic and Fiscal Outlook",
+    "country": "AUD",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-11-2026",
+    "time": "12:03am",
+    "forecast": "",
+    "previous": "",
     "actual": null
   },
   {
@@ -952,7 +985,7 @@
     "impact": "Low",
     "date": "12-11-2026",
     "time": "7:00am",
-    "forecast": "-0.4%",
+    "forecast": "-0.3%",
     "previous": "0.8%",
     "actual": null
   },
@@ -985,7 +1018,7 @@
     "impact": "Low",
     "date": "12-11-2026",
     "time": "7:00am",
-    "forecast": "0.0%",
+    "forecast": "-0.1%",
     "previous": "0.3%",
     "actual": null
   },
@@ -996,7 +1029,7 @@
     "impact": "Low",
     "date": "12-11-2026",
     "time": "7:00am",
-    "forecast": "0.1%",
+    "forecast": "0.0%",
     "previous": "0.7%",
     "actual": null
   },
@@ -1018,7 +1051,7 @@
     "impact": "Low",
     "date": "12-11-2026",
     "time": "9:00am",
-    "forecast": "-0.3%",
+    "forecast": "-0.2%",
     "previous": "1.2%",
     "actual": null
   },
@@ -1051,17 +1084,6 @@
     "impact": "Low",
     "date": "12-11-2026",
     "time": "10:15am",
-    "forecast": "",
-    "previous": "",
-    "actual": null
-  },
-  {
-    "title": "Italian 10-y Bond Auction",
-    "country": "EUR",
-    "currency": null,
-    "impact": "Low",
-    "date": "12-11-2026",
-    "time": "10:33am",
     "forecast": "",
     "previous": "",
     "actual": null
