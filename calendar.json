@@ -644,7 +644,7 @@
     "impact": "Low",
     "date": "12-09-2026",
     "time": "3:00pm",
-    "forecast": "3.65B",
+    "forecast": "3.65M",
     "previous": "3.75M",
     "actual": null
   },
@@ -677,7 +677,7 @@
     "impact": "Low",
     "date": "12-09-2026",
     "time": "3:30pm",
-    "forecast": "",
+    "forecast": "1.5M",
     "previous": "3.3M",
     "actual": null
   },
@@ -919,7 +919,7 @@
     "impact": "Low",
     "date": "12-10-2026",
     "time": "3:30pm",
-    "forecast": "",
+    "forecast": "-27B",
     "previous": "-24B",
     "actual": null
   },
