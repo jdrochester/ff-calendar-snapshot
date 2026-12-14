@@ -71,7 +71,7 @@
     "currency": null,
     "impact": "Low",
     "date": "12-14-2026",
-    "time": "9:03am",
+    "time": "9:02am",
     "forecast": "7.1%",
     "previous": "7.1%",
     "actual": null
@@ -82,7 +82,7 @@
     "currency": null,
     "impact": "Low",
     "date": "12-14-2026",
-    "time": "9:03am",
+    "time": "9:02am",
     "forecast": "220B",
     "previous": "-100B",
     "actual": null
@@ -118,17 +118,6 @@
     "time": "1:30pm",
     "forecast": "1.9%",
     "previous": "1.8%",
-    "actual": null
-  },
-  {
-    "title": "Common CPI y/y",
-    "country": "CAD",
-    "currency": null,
-    "impact": "Medium",
-    "date": "12-14-2026",
-    "time": "1:30pm",
-    "forecast": "2.6%",
-    "previous": "2.5%",
     "actual": null
   },
   {
