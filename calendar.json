@@ -215,7 +215,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "2:00am",
-    "forecast": "-8.3%",
+    "forecast": "-8.4%",
     "previous": "-8.1%",
     "actual": null
   },
@@ -226,7 +226,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "2:00am",
-    "forecast": "4.9%",
+    "forecast": "5.0%",
     "previous": "4.8%",
     "actual": null
   },
@@ -325,7 +325,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "7:30am",
-    "forecast": "0.8%",
+    "forecast": "0.4%",
     "previous": "0.9%",
     "actual": null
   },
@@ -336,7 +336,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "10:00am",
-    "forecast": "-0.3%",
+    "forecast": "-0.1%",
     "previous": "0.2%",
     "actual": null
   },
@@ -347,7 +347,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "10:00am",
-    "forecast": "31.2",
+    "forecast": "31.5",
     "previous": "35.6",
     "actual": null
   },
@@ -358,7 +358,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "10:00am",
-    "forecast": "23.5",
+    "forecast": "23.3",
     "previous": "26.5",
     "actual": null
   },
@@ -380,7 +380,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "1:15pm",
-    "forecast": "245K",
+    "forecast": "248K",
     "previous": "245K",
     "actual": null
   },
@@ -402,7 +402,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "1:30pm",
-    "forecast": "-1.8%",
+    "forecast": "-1.7%",
     "previous": "0.7%",
     "actual": null
   },
@@ -424,7 +424,7 @@
     "impact": "High",
     "date": "12-15-2026",
     "time": "1:30pm",
-    "forecast": "-0.2%",
+    "forecast": "-0.1%",
     "previous": "0.3%",
     "actual": null
   },
@@ -435,8 +435,19 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "1:30pm",
-    "forecast": "10.3",
+    "forecast": "10.4",
     "previous": "7.8",
+    "actual": null
+  },
+  {
+    "title": "GDT Price Index",
+    "country": "NZD",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-15-2026",
+    "time": "2:13pm",
+    "forecast": "",
+    "previous": "-3.6%",
     "actual": null
   },
   {
@@ -448,17 +459,6 @@
     "time": "3:00pm",
     "forecast": "",
     "previous": "",
-    "actual": null
-  },
-  {
-    "title": "GDT Price Index",
-    "country": "NZD",
-    "currency": null,
-    "impact": "Low",
-    "date": "12-15-2026",
-    "time": "3:50pm",
-    "forecast": "",
-    "previous": "-3.6%",
     "actual": null
   },
   {
@@ -512,7 +512,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "9:00pm",
-    "forecast": "",
+    "forecast": "164.2B",
     "previous": "155.3B",
     "actual": null
   },
@@ -534,7 +534,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "9:45pm",
-    "forecast": "-9.30B",
+    "forecast": "-9.14B",
     "previous": "-1.67B",
     "actual": null
   },
@@ -566,7 +566,7 @@
     "currency": null,
     "impact": "Low",
     "date": "12-15-2026",
-    "time": "11:30pm",
+    "time": "11:45pm",
     "forecast": "",
     "previous": "0.0%",
     "actual": null
@@ -589,7 +589,7 @@
     "impact": "Low",
     "date": "12-15-2026",
     "time": "11:50pm",
-    "forecast": "-0.81T",
+    "forecast": "-0.78T",
     "previous": "-0.77T",
     "actual": null
   },
@@ -677,7 +677,7 @@
     "impact": "Medium",
     "date": "12-16-2026",
     "time": "8:15am",
-    "forecast": "48.0",
+    "forecast": "47.9",
     "previous": "47.9",
     "actual": null
   },
@@ -710,7 +710,7 @@
     "impact": "Medium",
     "date": "12-16-2026",
     "time": "8:30am",
-    "forecast": "54.7",
+    "forecast": "54.6",
     "previous": "54.0",
     "actual": null
   },
@@ -776,7 +776,7 @@
     "impact": "Low",
     "date": "12-16-2026",
     "time": "10:00am",
-    "forecast": "3.22B",
+    "forecast": "2.87B",
     "previous": "2.08B",
     "actual": null
   },
@@ -842,7 +842,7 @@
     "impact": "Low",
     "date": "12-16-2026",
     "time": "2:15pm",
-    "forecast": "76.8%",
+    "forecast": "76.7%",
     "previous": "76.4%",
     "actual": null
   },
@@ -875,7 +875,7 @@
     "impact": "Low",
     "date": "12-16-2026",
     "time": "2:45pm",
-    "forecast": "54.4",
+    "forecast": "54.5",
     "previous": "54.7",
     "actual": null
   },
@@ -886,7 +886,7 @@
     "impact": "Low",
     "date": "12-16-2026",
     "time": "3:00pm",
-    "forecast": "0.6%",
+    "forecast": "0.7%",
     "previous": "0.5%",
     "actual": null
   },
@@ -908,7 +908,7 @@
     "impact": "Low",
     "date": "12-16-2026",
     "time": "3:30pm",
-    "forecast": "",
+    "forecast": "2.1M",
     "previous": "2.4M",
     "actual": null
   },
@@ -941,7 +941,7 @@
     "impact": "High",
     "date": "12-17-2026",
     "time": "12:30am",
-    "forecast": "20.5K",
+    "forecast": "23.0K",
     "previous": "-43.5K",
     "actual": null
   },
@@ -1029,7 +1029,7 @@
     "impact": "High",
     "date": "12-17-2026",
     "time": "12:00pm",
-    "forecast": "6-0-3",
+    "forecast": "5-0-4",
     "previous": "9-0-0",
     "actual": null
   },
@@ -1042,6 +1042,17 @@
     "time": "12:00pm",
     "forecast": "4.25%",
     "previous": "4.00%",
+    "actual": null
+  },
+  {
+    "title": "BOE Inflation Letter",
+    "country": "GBP",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-17-2026",
+    "time": "12:00pm",
+    "forecast": "",
+    "previous": "",
     "actual": null
   },
   {
@@ -1073,7 +1084,7 @@
     "impact": "Low",
     "date": "12-17-2026",
     "time": "1:30pm",
-    "forecast": "",
+    "forecast": "15.48B",
     "previous": "19.46B",
     "actual": null
   },
@@ -1084,7 +1095,7 @@
     "impact": "Low",
     "date": "12-17-2026",
     "time": "1:30pm",
-    "forecast": "-0.2%",
+    "forecast": "-0.1%",
     "previous": "0.3%",
     "actual": null
   },
@@ -1095,7 +1106,7 @@
     "impact": "Low",
     "date": "12-17-2026",
     "time": "1:30pm",
-    "forecast": "",
+    "forecast": "-0.1%",
     "previous": "-0.2%",
     "actual": null
   },
@@ -1106,7 +1117,7 @@
     "impact": "Low",
     "date": "12-17-2026",
     "time": "1:30pm",
-    "forecast": "-2.2%",
+    "forecast": "-2.3%",
     "previous": "-1.0%",
     "actual": null
   },
@@ -1117,7 +1128,7 @@
     "impact": "Medium",
     "date": "12-17-2026",
     "time": "1:30pm",
-    "forecast": "11.8",
+    "forecast": "12.3",
     "previous": "6.3",
     "actual": null
   },
@@ -1183,7 +1194,7 @@
     "impact": "Low",
     "date": "12-17-2026",
     "time": "3:00pm",
-    "forecast": "1.0%",
+    "forecast": "0.2%",
     "previous": "-4.7%",
     "actual": null
   },
@@ -1194,7 +1205,7 @@
     "impact": "Low",
     "date": "12-17-2026",
     "time": "3:30pm",
-    "forecast": "",
+    "forecast": "-43B",
     "previous": "-23B",
     "actual": null
   },
@@ -1326,7 +1337,7 @@
     "impact": "Medium",
     "date": "12-18-2026",
     "time": "7:00am",
-    "forecast": "-0.2%",
+    "forecast": "-0.3%",
     "previous": "0.7%",
     "actual": null
   },
@@ -1381,7 +1392,7 @@
     "impact": "Low",
     "date": "12-18-2026",
     "time": "1:30pm",
-    "forecast": "-1.2%",
+    "forecast": "-1.4%",
     "previous": "0.8%",
     "actual": null
   },
@@ -1392,7 +1403,7 @@
     "impact": "Low",
     "date": "12-18-2026",
     "time": "1:30pm",
-    "forecast": "-324B",
+    "forecast": "-328B",
     "previous": "-246B",
     "actual": null
   },
