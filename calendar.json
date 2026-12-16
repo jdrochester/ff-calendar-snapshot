@@ -561,17 +561,6 @@
     "actual": null
   },
   {
-    "title": "MI Leading Index m/m",
-    "country": "AUD",
-    "currency": null,
-    "impact": "Low",
-    "date": "12-15-2026",
-    "time": "11:45pm",
-    "forecast": "",
-    "previous": "0.0%",
-    "actual": null
-  },
-  {
     "title": "Core Machinery Orders m/m",
     "country": "JPY",
     "currency": null,
@@ -591,6 +580,17 @@
     "time": "11:50pm",
     "forecast": "-0.78T",
     "previous": "-0.77T",
+    "actual": null
+  },
+  {
+    "title": "MI Leading Index m/m",
+    "country": "AUD",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-16-2026",
+    "time": "12:02am",
+    "forecast": "",
+    "previous": "0.0%",
     "actual": null
   },
   {
@@ -941,7 +941,7 @@
     "impact": "High",
     "date": "12-17-2026",
     "time": "12:30am",
-    "forecast": "23.0K",
+    "forecast": "21.5K",
     "previous": "-43.5K",
     "actual": null
   },
@@ -974,7 +974,7 @@
     "impact": "Low",
     "date": "12-17-2026",
     "time": "9:00am",
-    "forecast": "90.7",
+    "forecast": "90.9",
     "previous": "90.6",
     "actual": null
   },
