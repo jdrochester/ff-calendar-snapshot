@@ -1100,17 +1100,6 @@
     "actual": null
   },
   {
-    "title": "NHPI m/m",
-    "country": "CAD",
-    "currency": null,
-    "impact": "Low",
-    "date": "12-17-2026",
-    "time": "1:30pm",
-    "forecast": "-0.1%",
-    "previous": "-0.2%",
-    "actual": null
-  },
-  {
     "title": "RMPI m/m",
     "country": "CAD",
     "currency": null,
@@ -1281,7 +1270,7 @@
     "currency": null,
     "impact": "High",
     "date": "12-18-2026",
-    "time": "3:30am",
+    "time": "2:53am",
     "forecast": "<1.50%",
     "previous": "<1.25%",
     "actual": null
@@ -1292,7 +1281,7 @@
     "currency": null,
     "impact": "High",
     "date": "12-18-2026",
-    "time": "3:30am",
+    "time": "2:53am",
     "forecast": "",
     "previous": "",
     "actual": null
