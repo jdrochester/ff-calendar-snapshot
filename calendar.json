@@ -44,17 +44,6 @@
     "actual": null
   },
   {
-    "title": "Foreign Direct Investment ytd/y",
-    "country": "CNY",
-    "currency": null,
-    "impact": "Low",
-    "date": "12-21-2026",
-    "time": "7:02am",
-    "forecast": "",
-    "previous": "-2.4%",
-    "actual": null
-  },
-  {
     "title": "German Buba Monthly Report",
     "country": "EUR",
     "currency": null,
@@ -99,6 +88,17 @@
     "actual": null
   },
   {
+    "title": "BOJ Core CPI y/y",
+    "country": "JPY",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-22-2026",
+    "time": "5:00am",
+    "forecast": "",
+    "previous": "2.3%",
+    "actual": null
+  },
+  {
     "title": "Current Account",
     "country": "GBP",
     "currency": null,
@@ -140,6 +140,17 @@
     "time": "7:00am",
     "forecast": "0.4%",
     "previous": "0.4%",
+    "actual": null
+  },
+  {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-22-2026",
+    "time": "7:02am",
+    "forecast": "",
+    "previous": "-2.4%",
     "actual": null
   },
   {
