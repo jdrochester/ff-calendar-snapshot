@@ -143,17 +143,6 @@
     "actual": null
   },
   {
-    "title": "Foreign Direct Investment ytd/y",
-    "country": "CNY",
-    "currency": null,
-    "impact": "Low",
-    "date": "12-22-2026",
-    "time": "7:02am",
-    "forecast": "",
-    "previous": "-2.4%",
-    "actual": null
-  },
-  {
     "title": "ADP Weekly Employment Change",
     "country": "USD",
     "currency": null,
@@ -228,6 +217,17 @@
     "time": "11:50pm",
     "forecast": "",
     "previous": "",
+    "actual": null
+  },
+  {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-23-2026",
+    "time": "7:02am",
+    "forecast": "",
+    "previous": "-2.4%",
     "actual": null
   },
   {
