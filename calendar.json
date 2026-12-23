@@ -220,14 +220,14 @@
     "actual": null
   },
   {
-    "title": "Foreign Direct Investment ytd/y",
-    "country": "CNY",
+    "title": "German Import Prices m/m",
+    "country": "EUR",
     "currency": null,
     "impact": "Low",
     "date": "12-23-2026",
-    "time": "7:02am",
-    "forecast": "",
-    "previous": "-2.4%",
+    "time": "7:00am",
+    "forecast": "-0.4%",
+    "previous": "1.8%",
     "actual": null
   },
   {
@@ -303,7 +303,7 @@
     "impact": "Low",
     "date": "12-23-2026",
     "time": "1:30pm",
-    "forecast": "-0.5%",
+    "forecast": "-0.7%",
     "previous": "0.2%",
     "actual": null
   },
@@ -347,7 +347,7 @@
     "impact": "Low",
     "date": "12-23-2026",
     "time": "3:30pm",
-    "forecast": "",
+    "forecast": "-0.9M",
     "previous": "-2.1M",
     "actual": null
   },
@@ -358,7 +358,7 @@
     "impact": "Low",
     "date": "12-23-2026",
     "time": "5:00pm",
-    "forecast": "",
+    "forecast": "-100B",
     "previous": "-55B",
     "actual": null
   },
@@ -393,6 +393,17 @@
     "time": "1:05am",
     "forecast": "",
     "previous": "",
+    "actual": null
+  },
+  {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-24-2026",
+    "time": "7:02am",
+    "forecast": "",
+    "previous": "-2.4%",
     "actual": null
   },
   {
