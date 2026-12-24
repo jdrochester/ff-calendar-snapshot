@@ -330,6 +330,17 @@
     "actual": null
   },
   {
+    "title": "Unemployment Claims",
+    "country": "USD",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-23-2026",
+    "time": "1:30pm",
+    "forecast": "190K",
+    "previous": "181K",
+    "actual": null
+  },
+  {
     "title": "New Home Sales",
     "country": "USD",
     "currency": null,
@@ -390,20 +401,9 @@
     "currency": null,
     "impact": "High",
     "date": "12-24-2026",
-    "time": "1:05am",
+    "time": "3:44am",
     "forecast": "",
     "previous": "",
-    "actual": null
-  },
-  {
-    "title": "Foreign Direct Investment ytd/y",
-    "country": "CNY",
-    "currency": null,
-    "impact": "Low",
-    "date": "12-24-2026",
-    "time": "7:02am",
-    "forecast": "",
-    "previous": "-2.4%",
     "actual": null
   },
   {
@@ -415,17 +415,6 @@
     "time": "7:02am",
     "forecast": "",
     "previous": "",
-    "actual": null
-  },
-  {
-    "title": "Unemployment Claims",
-    "country": "USD",
-    "currency": null,
-    "impact": "Low",
-    "date": "12-24-2026",
-    "time": "1:30pm",
-    "forecast": "190K",
-    "previous": "181K",
     "actual": null
   },
   {
@@ -503,6 +492,17 @@
     "time": "7:01am",
     "forecast": "",
     "previous": "",
+    "actual": null
+  },
+  {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "currency": null,
+    "impact": "Low",
+    "date": "12-25-2026",
+    "time": "7:02am",
+    "forecast": "",
+    "previous": "-2.4%",
     "actual": null
   },
   {
