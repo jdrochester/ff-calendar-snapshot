@@ -416,5 +416,16 @@
     "forecast": "",
     "previous": "",
     "actual": null
+  },
+  {
+    "title": "President Trump Speaks",
+    "country": "USD",
+    "currency": null,
+    "impact": "Medium",
+    "date": "01-02-2027",
+    "time": "2:00pm",
+    "forecast": "",
+    "previous": "",
+    "actual": null
   }
 ]
